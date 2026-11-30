@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">ResolveAI</string>
+    <string name="brand_label">ResolveAI</string>
+    <string name="nav_live_chat">Live Chat</string>
+    <string name="nav_tickets">Tickets</string>
+    <string name="nav_knowledge">Knowledge</string>
+    <string name="nav_settings">Settings</string>
+    <string name="home_status_ready">Live AI Ready</string>
+    <string name="home_headline">How can we help right now?</string>
+    <string name="home_subtitle">AI resolutions in under 30 seconds · No waiting on hold</string>
+    <string name="search_placeholder">Describe issue or type order #…</string>
+    <string name="immediate_solutions">Immediate Solutions</string>
+    <string name="explore_all_count">Explore All (9)</string>
+    <string name="start_instant_ai_chat">Start Instant AI Chat</string>
+    <string name="availability_caption">Available 24/7 · Average response 1.2s</string>
+    <string name="ticket_details_title">Ticket Details</string>
+    <string name="chat_input_placeholder">Ask ResolveAI or describe problem…</string>
+    <string name="handoff_title">Seamless Agent Handoff</string>
+    <string name="handoff_subtitle">No repeating needed — full AI transcript &amp; telemetry pre-loaded.</string>
+    <string name="cd_search_tickets">Search tickets</string>
+    <string name="cd_user_profile">User profile</string>
+    <string name="cd_voice_prompt">Voice search prompt</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_add_attachment">Add photo attachment</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_dismiss_sheet">Dismiss sheet</string>
+    <string name="cd_delivery_proof">Driver safe-place delivery proof photo</string>
+    <string name="cd_brand_logo">ResolveAI brand logo</string>
+</resources>

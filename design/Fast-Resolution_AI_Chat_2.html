@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "outline": "#7a7585", "on-tertiary-fixed": "#351000", "error-container": "#ffdad6", "error": "#ba1a1a", "on-error-container": "#93000a", "inverse-on-surface": "#eef0ff", "on-surface": "#131b2e", "on-secondary-fixed": "#002113", "surface-container": "#f0ebfc", "secondary-container": "#9af2c5", "surface-container-highest": "#dae2fc", "on-primary-fixed": "#22005d", "on-primary-container": "#e3d6ff", "on-primary": "#ffffff", "tertiary-fixed-dim": "#ffb694", "secondary-fixed-dim": "#81d8ad", "surface-tint": "#702ef3", "primary-container": "#ece6ff", "on-tertiary-container": "#ffd3c0", "on-secondary-container": "#0c714d", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "on-primary-fixed-variant": "#5400cc", "on-surface-variant": "#494456", "background": "#fbf8ff", "secondary-fixed": "#9df4c8", "surface-bright": "#faf8ff", "on-background": "#131b2e", "inverse-surface": "#283044", "primary": "#702ef3", "secondary": "#006c49", "on-error": "#ffffff", "surface-variant": "#dae2fc", "on-secondary-fixed-variant": "#005236", "primary-fixed-dim": "#cfbcff", "inverse-primary": "#cfbcff", "tertiary-container": "#9e4718", "tertiary": "#7f3000", "on-tertiary-fixed-variant": "#7b2f00", "on-secondary": "#ffffff", "tertiary-fixed": "#ffdbcc", "surface-dim": "#d2d9f4", "surface": "#fbf8ff", "surface-container-high": "#e1e7ff", "surface-container-low": "#f6f2fe", "outline-variant": "#cbc3d9", "primary-fixed": "#e9ddff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin-lg": "1.5rem", "gutter": "1rem", "space-xl": "2rem", "space-md": "1rem", "space-lg": "1.5rem", "margin": "1rem", "gutter-sm": "0.75rem", "space-xs": "0.25rem", "space-sm": "0.5rem" }, fontFamily: { "label-md": ["Inter"], "label-lg": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "headline-lg": ["Inter"], "title-md": ["Inter"], "headline-sm": ["Inter"], "label-sm": ["Inter"], "headline-md": ["Inter"] }, fontSize: { "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "400" }], "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" }], "headline-lg": ["30px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }], "title-md": ["16px", { lineHeight: "22px", letterSpacing: "0em", fontWeight: "600" }], "headline-sm": ["18px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "500" }], "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "-0.015em", fontWeight: "600" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center justify-between px-margin h-6 text-on-surface-variant font-label-sm text-label-sm select-none"><span>9:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[14px]">battery_full</span></div></div><div class="h-14 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="Fast AI Support Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBc4CNAb3Qg9GhihCFArPwDjtxH-5z8cVCOlI4Ty6uW5E3gUFrKqtEbsOQZGONvnwbZw_Pabko1ny6LWdng4OePAGz-r86hP5fNmzAa6p-Psj9meGy9a2vB2BKuSLIjZSEVIbRT_f0V3Sdd3yn7ed3U3xmNOMraLjeGQkGrzyfRwPbgTnaps0AAS3W5s-C7RSD7LQJv4kr1yKYIqyViVf8AQMu1kx9gQTV7t9RoodJs"/><h1 class="font-title-md text-title-md text-on-surface leading-tight">Ticket Details</h1></div><div class="flex items-center gap-space-sm"><button aria-label="More options" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">more_vert</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-safe bg-surface"><div class="flex flex-col w-full relative pb-4">
+<!-- Pinned Order Context Banner -->
+<div class="sticky top-0 z-20 w-full bg-surface-container-high border-b border-primary/10 px-gutter py-2.5 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-7 h-7 rounded-full bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[16px]">local_shipping</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Order #4821</span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Delivered Today</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Premium 2-Day Air • Front Porch</span>
+</div>
+</div>
+<button class="shrink-0 h-10 px-3 flex items-center justify-center font-label-md text-label-md font-semibold text-primary hover:bg-surface-container rounded-lg transition-colors active:scale-95">
+      Switch
+    </button>
+</div>
+<!-- Chat Content Stream -->
+<div class="px-gutter pt-3 flex flex-col gap-space-md">
+<!-- Chat Timestamp Header & SLA Badge -->
+<div class="flex flex-col items-center gap-1.5 my-1">
+<div class="inline-flex items-center gap-1.5 bg-secondary-container/30 px-3 py-1 rounded-full border border-secondary-container/50">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container font-semibold">Avg. resolution: &lt; 30 sec</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Today 10:24 AM</span>
+</div>
+<!-- User Message Bubble -->
+<div class="flex flex-col items-end gap-1 w-full pl-8">
+<div class="bg-primary text-on-primary rounded-xl rounded-tr-none px-4 py-3 shadow-sm max-w-[85%]">
+<p class="font-body-md text-body-md text-on-primary leading-snug">My package says delivered but I can't find it anywhere.</p>
+</div>
+<div class="flex items-center gap-1 pr-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">10:24 AM</span>
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">done_all</span>
+</div>
+</div>
+<!-- AI Rich Solution Container -->
+<div class="flex flex-col gap-2 w-full pr-2">
+<!-- AI Sender Metadata -->
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-on-primary text-[14px]">bolt</span>
+</div>
+<span class="font-label-md text-label-md font-semibold text-on-surface">ResolveAI Assistant</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Just now</span>
+</div>
+<!-- Main Rich Solution Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-outline-variant/30 flex flex-col gap-space-md">
+<!-- Direct High-Clarity Answer -->
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary-container/40 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">explore_nearby</span>
+</div>
+<div>
+<h2 class="font-title-md text-title-md text-on-surface font-bold leading-snug">
+              Package was placed at Front Porch Behind Planter at 10:18 AM.
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Carrier noted tucking the parcel behind the stone planter beside the welcome mat to shield from rain and street view.
+            </p>
+</div>
+</div>
+<!-- Visual Micro Delivery Timeline -->
+<div class="bg-surface-container-low rounded-lg p-3 border border-outline-variant/20">
+<div class="flex items-center justify-between text-on-surface-variant mb-2">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-outline">Delivery Track</span>
+<span class="font-label-sm text-label-sm font-bold text-secondary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">verified</span> Real-time Verified
+            </span>
+</div>
+<div class="relative flex items-center justify-between w-full px-1">
+<!-- Timeline Connectors -->
+<div class="absolute left-6 right-6 top-3 h-0.5 bg-primary/20 -z-0"></div>
+<div class="absolute left-6 right-1/2 top-3 h-0.5 bg-secondary -z-0"></div>
+<!-- Step 1 -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[13px]">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Shipped</span>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[13px]">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Transit</span>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center gap-1 z-10">
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[13px]">home_pin</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">10:18 AM</span>
+</div>
+</div>
+</div>
+<!-- Proof-of-Delivery Visual Card -->
+<div class="relative rounded-lg overflow-hidden bg-surface-container group">
+<div class="aspect-[16/10] w-full relative">
+<img class="w-full h-full object-cover" data-alt="Clear daytime photograph of a cardboard delivery package resting squarely on a gray patterned welcome mat outside a dark front door next to a green potted fern planter on stone paving" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrihYJI-39Y---zxVxG-JXpSiGkH9SMvMB2YKs-nrgzFN4KviNb2o_ucbvX5rGhd9pE9m-LsZU1fT6kYJJWduKZSIiW7PnLTW1DZE7b_Wy__b3yN1upfcG7EGAULchJR2ZhnfaxprZJwLJq_zwuBsmGzAADszo6CsZ1yGEIqcm9sH4b2MEIy9EU-nE_ff6zPwMVXtCFsKcG7LF4Ppqcx6LG5Us1CqgsiyRR5ABqAGx"/>
+<!-- Scrim gradient -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-black/20"></div>
+<!-- Top tags -->
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="inline-flex items-center gap-1 bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface px-2.5 py-1 rounded-full font-label-sm text-label-sm font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary">pin_drop</span>
+                GPS: 41.8781° N, 87.6298° W
+              </span>
+</div>
+<!-- Bottom metadata overlay -->
+<div class="absolute bottom-2.5 inset-x-2.5 flex items-end justify-between">
+<div class="flex flex-col text-on-primary">
+<span class="font-label-sm text-label-sm opacity-90">Carrier Drop Tag #9924</span>
+<span class="font-label-md text-label-md font-bold">Driver Safe-Place Photo</span>
+</div>
+<button class="h-8 px-2.5 bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-on-surface rounded-full flex items-center gap-1 font-label-sm text-label-sm font-semibold backdrop-blur-sm shadow-md active:scale-95 transition-all" id="inspectPhotoBtn">
+<span class="material-symbols-outlined text-[16px]">fullscreen</span> Expand
+              </button>
+</div>
+</div>
+</div>
+<!-- In-Chat Solution Action Triggers -->
+<div class="flex flex-col gap-2 pt-1">
+<button class="w-full min-h-[48px] px-4 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container border border-primary/10 text-on-surface flex items-center justify-between transition-colors active:scale-[0.99]">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px]">zoom_in</span>
+<span class="font-label-lg text-label-lg font-semibold">Inspect High-Res Delivery Photo</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">chevron_right</span>
+</button>
+<button class="w-full min-h-[48px] px-4 py-2.5 rounded-lg bg-primary text-on-primary hover:bg-primary/90 flex items-center justify-between transition-colors shadow-sm active:scale-[0.99]">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-on-primary text-[20px]">report</span>
+<span class="font-label-lg text-label-lg font-semibold">Report Missing Package</span>
+</div>
+<span class="material-symbols-outlined text-on-primary text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Quick Resolution Feedback Strip -->
+<div class="flex items-center justify-between px-2 pt-1">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Did this locate it?</span>
+<button aria-label="Helpful" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors active:scale-90" id="thumbUpBtn">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+</button>
+<button aria-label="Not helpful" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-error flex items-center justify-center transition-colors active:scale-90" id="thumbDownBtn">
+<span class="material-symbols-outlined text-[18px]">thumb_down</span>
+</button>
+</div>
+<button class="flex items-center gap-1.5 h-9 px-2 text-primary font-label-md text-label-md font-semibold hover:bg-surface-container-low rounded-lg transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+          Talk to Human
+        </button>
+</div>
+</div>
+</div>
+<!-- Ambient Spacer to prevent bottom fixed bar overlap -->
+<div class="h-32 w-full shrink-0"></div>
+<!-- Bottom Thumb-Zone Floating Control Dock -->
+<div class="fixed bottom-0 inset-x-0 z-30 pb-safe bg-surface/90 backdrop-blur-lg border-t border-primary/10 shadow-lg">
+<!-- Quick-Reply Action Chips (Horizontal Scroll) -->
+<div class="w-full overflow-x-auto no-scrollbar pt-2.5 pb-2 px-gutter flex items-center gap-2">
+<button class="shrink-0 h-9 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container-high text-on-surface border border-outline-variant/30 font-label-md text-label-md flex items-center gap-1.5 shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-primary">groups</span>
+        Check neighbor drop-off
+      </button>
+<button class="shrink-0 h-9 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container-high text-on-surface border border-outline-variant/30 font-label-md text-label-md flex items-center gap-1.5 shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-tertiary">currency_exchange</span>
+        Request instant refund
+      </button>
+<button class="shrink-0 h-9 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container-high text-on-surface border border-outline-variant/30 font-label-md text-label-md flex items-center gap-1.5 shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-secondary">call</span>
+        Call delivery driver
+      </button>
+</div>
+<!-- Integrated Message Input Bar -->
+<div class="px-gutter pb-3 pt-1">
+<div class="bg-surface-container-lowest rounded-full p-1.5 pl-2 flex items-center border border-outline-variant/40 shadow-md gap-1">
+<!-- Attachment Action -->
+<button aria-label="Add attachment" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface active:scale-90 transition-all shrink-0">
+<span class="material-symbols-outlined text-[22px]">add_photo_alternate</span>
+</button>
+<!-- Dynamic Input Field -->
+<input class="flex-1 min-w-0 bg-transparent py-2 px-1 text-on-surface placeholder:text-outline font-body-md text-body-md focus:outline-none" placeholder="Ask ResolveAI or describe problem..." type="text"/>
+<!-- Voice Memo Button -->
+<button aria-label="Voice input" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-primary active:scale-90 transition-all shrink-0">
+<span class="material-symbols-outlined text-[22px]">mic</span>
+</button>
+<!-- Send Pill Action -->
+<button aria-label="Send message" class="w-10 h-10 rounded-full bg-primary hover:bg-primary/90 text-on-primary flex items-center justify-center shadow-sm active:scale-90 transition-transform shrink-0">
+<span class="material-symbols-outlined text-[20px] ml-0.5">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple delightful micro-interactions for feedback buttons
+  const thumbUp = document.getElementById('thumbUpBtn');
+  const thumbDown = document.getElementById('thumbDownBtn');
+  
+  if (thumbUp && thumbDown) {
+    thumbUp.addEventListener('click', () => {
+      thumbUp.classList.toggle('bg-secondary-container');
+      thumbUp.classList.toggle('text-on-secondary-container');
+      thumbDown.classList.remove('bg-error-container', 'text-on-error-container');
+    });
+
+    thumbDown.addEventListener('click', () => {
+      thumbDown.classList.toggle('bg-error-container');
+      thumbDown.classList.toggle('text-on-error-container');
+      thumbUp.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+    });
+  }
+</script></main></body></html>

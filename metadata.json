@@ -1,0 +1,6 @@
+{
+  "name": "ResolveAI",
+  "description": "Fast-resolution AI customer support app with live chat, order diagnostics, and smart agent handoff.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

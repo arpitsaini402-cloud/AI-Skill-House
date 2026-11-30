@@ -1,0 +1,83 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light palette derived from Stitch design system
+val IndigoPrimary = Color(0xFF3525CD)
+val OnIndigoPrimary = Color(0xFFFFFFFF)
+val IndigoPrimaryContainer = Color(0xFF4F46E5)
+val OnIndigoPrimaryContainer = Color(0xFFDAD7FF)
+val IndigoPrimaryFixed = Color(0xFFE2DFFF)
+val IndigoPrimaryFixedDim = Color(0xFFC3C0FF)
+val OnIndigoPrimaryFixed = Color(0xFF0F0069)
+val OnIndigoPrimaryFixedVariant = Color(0xFF3323CC)
+
+val EmeraldSecondary = Color(0xFF006C49)
+val OnEmeraldSecondary = Color(0xFFFFFFFF)
+val MintSecondaryContainer = Color(0xFF6CF8BB)
+val OnMintSecondaryContainer = Color(0xFF00714D)
+val MintSecondaryFixed = Color(0xFF6FFBBE)
+val MintSecondaryFixedDim = Color(0xFF4EDEA3)
+val OnMintSecondaryFixed = Color(0xFF002113)
+
+val AmberTertiary = Color(0xFF7E3000)
+val OnAmberTertiary = Color(0xFFFFFFFF)
+val AmberTertiaryContainer = Color(0xFFA44100)
+val OnAmberTertiaryContainer = Color(0xFFFFD2BE)
+val PeachTertiaryFixed = Color(0xFFFFDBCC)
+val OnPeachTertiaryFixedVariant = Color(0xFF7B2F00)
+
+val CoralError = Color(0xFFBA1A1A)
+val OnCoralError = Color(0xFFFFFFFF)
+val CoralErrorContainer = Color(0xFFFFDAD6)
+val OnCoralErrorContainer = Color(0xFF93000A)
+
+val SurfaceLight = Color(0xFFFAF8FF)
+val OnSurfaceLight = Color(0xFF131B2E)
+val OnSurfaceVariantLight = Color(0xFF464555)
+val SurfaceVariantLight = Color(0xFFDAE2FD)
+val SurfaceContainerLowestLight = Color(0xFFFFFFFF)
+val SurfaceContainerLowLight = Color(0xFFF2F3FF)
+val SurfaceContainerLight = Color(0xFFEAEDFF)
+val SurfaceContainerHighLight = Color(0xFFE2E7FF)
+val SurfaceContainerHighestLight = Color(0xFFDAE2FD)
+val SurfaceDimLight = Color(0xFFD2D9F4)
+val SurfaceBrightLight = Color(0xFFFAF8FF)
+val OutlineLight = Color(0xFF777587)
+val OutlineVariantLight = Color(0xFFC7C4D8)
+val InverseSurfaceLight = Color(0xFF283044)
+val InverseOnSurfaceLight = Color(0xFFEEF0FF)
+val SurfaceTintLight = Color(0xFF4D44E3)
+
+// Dark palette harmonized with Stitch Indigo & Mint Emerald
+val IndigoPrimaryDark = Color(0xFFC3C0FF)
+val OnIndigoPrimaryDark = Color(0xFF1A0896)
+val IndigoPrimaryContainerDark = Color(0xFF3D32D9)
+val OnIndigoPrimaryContainerDark = Color(0xFFE2DFFF)
+
+val EmeraldSecondaryDark = Color(0xFF4EDEA3)
+val OnEmeraldSecondaryDark = Color(0xFF003824)
+val MintSecondaryContainerDark = Color(0xFF005236)
+val OnMintSecondaryContainerDark = Color(0xFF6FFBBE)
+
+val AmberTertiaryDark = Color(0xFFFFB695)
+val OnAmberTertiaryDark = Color(0xFF561F00)
+val AmberTertiaryContainerDark = Color(0xFF7B2F00)
+val OnAmberTertiaryContainerDark = Color(0xFFFFDBCC)
+
+val ErrorDark = Color(0xFFFFB4AB)
+val OnErrorDark = Color(0xFF690005)
+val ErrorContainerDark = Color(0xFF93000A)
+val OnErrorContainerDark = Color(0xFFFFDAD6)
+
+val SurfaceDark = Color(0xFF0F1422)
+val OnSurfaceDark = Color(0xFFE3E7F8)
+val OnSurfaceVariantDark = Color(0xFFC4C4D4)
+val SurfaceVariantDark = Color(0xFF283044)
+val SurfaceContainerLowestDark = Color(0xFF0A0E19)
+val SurfaceContainerLowDark = Color(0xFF161D2F)
+val SurfaceContainerDark = Color(0xFF1C243A)
+val SurfaceContainerHighDark = Color(0xFF252E47)
+val SurfaceContainerHighestDark = Color(0xFF303A56)
+val OutlineDark = Color(0xFF908FA3)
+val OutlineVariantDark = Color(0xFF464555)
